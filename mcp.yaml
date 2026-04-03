@@ -1,0 +1,14 @@
+name: geoint-services
+framework: fastmcp-python
+version: 0.1.0
+description: Geospatial intelligence and satellite imagery analysis tools
+author: kcbabo
+email: keith@solo.io
+secrets:
+    local:
+        enabled: false
+        provider: env
+        file: .env.local
+runtimeHint: python
+runtimeArgs:
+    - src/main.py
